@@ -34,11 +34,11 @@ const FeatureList: FeatureItem[] = [
     ),
   },
   {
-    title: 'Produzido pelo IFPR',
+    title: 'Produzido pelo IFPI',
     Svg: require('../../../static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Um trabalho feito em equipe por docentes do campus Assis Chateaubriand
+        Um trabalho feito para o Campus São Raimundo Nonato
         com muito esmero e carinho.
       </>
     ),

@@ -50,21 +50,21 @@ function makeVersionNames() {
 const versions = require('./versions.json')
 
 const config: Config = {
-  title: 'Quadro de Horários do IFPR - Assis Chateaubriand',
+  title: 'Horários IFPI - Campus São Raimundo Nonato',
   tagline:
-    '"Com organização e tempo, acha-se o segredo de fazer tudo e bem feito." - Pitágoras',
+    '"O problema nunca é a falta de tempo, e sim de organização." - Franco Mathson',
    favicon: 'img/favicon.gif',
 
   // Set the production url of your site here
-  url: 'https://vonmecheln.github.io/',
+  url: 'https://sergiocastro9.github.io/',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/ifpr-horarios/',
+  baseUrl: '/ifpi-srn-horarios/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'vonmecheln', // Usually your GitHub org/user name.
-  projectName: 'ifpr-horarios', // Usually your repo name.
+  organizationName: 'sergiocastro9', // Usually your GitHub org/user name.
+  projectName: 'ifpi-srn-horarios', // Usually your repo name.
   trailingSlash: false,
 
   onBrokenLinks: 'warn',
@@ -85,7 +85,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: './sidebars.ts',
-          versions: makeVersionNames(),
+         // versions: makeVersionNames(),
           onlyIncludeVersions: (() => {
             if (isBuildFast) {
               return ['current']
@@ -116,7 +116,7 @@ const config: Config = {
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
       logo: {
-        alt: 'My Site Logo',
+        alt: 'IFPI SRN',
         src: 'img/logo.svg',
         srcDark: 'img/logoDark.svg',
       },
@@ -132,7 +132,7 @@ const config: Config = {
         //   label: 'Campus Assis Chateaubriand',
         //   position: 'right',
         // },
-        {
+       /* {
           type: 'docsVersionDropdown',
           // dropdownItemsAfter: [
           //   {
@@ -144,7 +144,7 @@ const config: Config = {
           //     label: 'Todas as versões',
           //   },
           // ]
-        },
+        }, */
         {
           type: 'search',
           position: 'right',
@@ -173,8 +173,8 @@ const config: Config = {
           title: 'Institucional',
           items: [
             {
-              label: 'Campus Assis Chateaubriand',
-              href: 'https://assis.ifpr.edu.br',
+              label: 'IFPI Campus São Raimundo Nonato',
+              href: 'https://www.ifpi.edu.br/saoraimundononato',
             },
             // {
             //   label: 'Discord',
@@ -185,7 +185,7 @@ const config: Config = {
             //   href: 'https://twitter.com/docusaurus',
             // },
           ],
-        },
+        },/*
         {
           title: 'Mais',
           items: [
@@ -194,22 +194,18 @@ const config: Config = {
               href: 'https://github.com/vonmecheln/ifpr-horarios',
             },
           ],
-        },
+        }, */
         {
           title: 'Contato',
           items: [
             {
-              label: 'vonmecheln',
-              href: 'https://github.com/vonmecheln',
-            },
-            {
-              label: 'ricardorhv',
-              href: 'https://github.com/ricardorhv',
-            },
+              label: 'Prof. Sérgio Castro',
+              href: 'mailto:sergio.castro@ifpi.edu.br',
+            }, 
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Von Mechlen e Ricardo Vinciguerra. Desenvolvido com Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Sérgio Castro. Desenvolvido com Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,
@@ -221,7 +217,7 @@ const config: Config = {
     [
       '@docusaurus/plugin-google-gtag',
       {
-        trackingID: 'GTM-MQ8B67G4',
+        trackingID: 'GTM-5QHWB85N',
         anonymizeIP: false,
       },
     ],
